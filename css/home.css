@@ -1,0 +1,135 @@
+body{
+    background-color: (white);
+    background-image: linear-gradient(#FF8B28, #FF8B28, cyan);
+    padding: 0px 20px;
+}
+
+h1{
+    color: white;
+    font-family: "san-serif", "Arial";
+}
+
+p{
+    color: white;
+    font-family: 'Courier New', monospace;
+}
+
+.start{
+    border-bottom: 2px solid white;
+}
+
+h2{
+    color: white;
+    font-family: "san-serif", Arial, Helvetica, sans-serif;
+}
+
+.navBar{
+    display: flex;
+    padding: 0 20px;
+    align-items: center;
+    background-color: orange;
+    width: auto;
+    height: 60px;
+    gap: 50px;
+    margin-bottom: 30px;
+}
+
+.box-link{
+    display: flex;
+    font-size: 30px;
+    line-height: 60px;
+    text-decoration: none;
+    color: rgb(112, 231, 255);
+    opacity: 0.8;
+    transition: all 0.3s ease;
+    font-weight: 400;
+}
+
+.box-link:hover{
+    transform: scale(1.2);
+    opacity: 1;
+}
+
+.frame{
+    border-radius: 20px;
+    margin-top: 20px;
+    min-width: 500px;
+    height: 500px; 
+}
+
+.frame2{
+    border-radius: 20px;
+    margin-top: 20px;
+    min-width: 500px;
+    height: 900px; 
+}
+
+.frame3{
+    border-radius: 20px;
+    margin-top: 20px;
+    min-width: 400px;
+    height: 400px; 
+}
+
+.frame4{
+    border-radius: 20px;
+    margin-top: 20px;
+    min-width: 600px;
+    height: 600px; 
+}
+
+.frame5{
+    border-radius: 20px;
+    margin-top: 20px;
+    min-width: 650px;
+    height: 500px; 
+}
+
+.frame6{
+    border-radius: 20px;
+    margin-top: 20px;
+    min-width: 650px;
+    height: 500px; 
+}
+
+.grid-container {
+    display: flex;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px;
+    gap: 10em;
+    justify-content: center;
+  align-items: center;
+}
+
+
+.container {
+  display: flex;
+  text-align: center;
+  width: 100%; /* The full screen width */
+}
+
+.right-half {
+    color: white;
+    font-family: 'Courier New', monospace;
+  flex-basis: 50%; 
+}
+
+
+.left-half {
+    color: white;
+    font-family: 'Courier New', monospace;
+  flex-basis: 50%;
+}
+
+
+.center-text {
+  text-align: center;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2rem;
+  width: 100%;
+  margin-bottom: 4rem;
+}
